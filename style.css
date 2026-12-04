@@ -1,0 +1,21 @@
+*{
+    margin: 100;
+    padding: 0;
+}
+body{
+    background-color: beige;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+ul, p{
+    color:blueviolet;
+}
+#title{
+    position: relative;
+    left: 50%;
+    right: 20%;
+}
+img{
+    margin: 400px;
+    padding:0px;
+
+}
